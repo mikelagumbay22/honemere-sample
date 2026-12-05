@@ -1,0 +1,40 @@
+{
+  "name": "Honemere",
+  "tagline": "Barbershop, Mississauga",
+  "description": "Honemere is a made-up appointment-only barbershop in Mississauga. Sample design by Northpage.",
+  "colors": { "bg": "#0B0B0B", "bg2": "#080808", "text": "#E9DFCB", "cream": "#F3E6C8", "accent": "#E0A04A", "line": "rgba(243,230,200,.14)" },
+  "fonts": { "serif": "'Cormorant Garamond', Georgia, serif", "sans": "'Inter', system-ui, sans-serif", "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" },
+  "cta": { "label": "Book a chair", "slug": "visit" },
+  "pages": [
+    { "slug": "", "label": "Home" },
+    { "slug": "the-chair", "label": "The Chair", "blurb": "Cuts, hot-towel shaves and beard work, with how long each one takes and what it costs." },
+    { "slug": "visit", "label": "Visit", "blurb": "Where we are, when we are open, and how to book your time in the chair." },
+    { "slug": "about", "label": "About", "blurb": "A short note on why the shop has one chair and one lamp." }
+  ],
+  "hero": {
+    "poster": "hero/poster.webp",
+    "desktop": { "dir": "hero/d", "count": 96 },
+    "mobile": { "dir": "hero/m", "count": 96 },
+    "scrollHeight": "420vh",
+    "beats": [
+      { "from": 0.0, "to": 0.2, "pos": "top", "kicker": "Mississauga · By appointment", "text": "One chair. One lamp." },
+      { "from": 0.34, "to": 0.58, "pos": "left", "text": "No rush. Just a good cut." },
+      { "from": 0.74, "to": 1.0, "pos": "bottom", "text": "Honemere", "sub": "Cuts, hot-towel shaves and beard work, one guest at a time." }
+    ]
+  },
+  "home": {
+    "intro": { "kicker": "The shop", "title": "A quiet room, a classic chair, and as long as your cut needs.", "body": "We book one guest at a time, so nobody is waiting behind you and nothing is rushed. Come in, sit down, and tell us how you like it." },
+    "cards": [
+      { "meta": "45 min · $55", "title": "The cut", "body": "Scissors and clippers, a wash, and a hot towel to finish. Shaped to how you actually wear your hair." },
+      { "meta": "40 min · $50", "title": "The shave", "body": "A traditional straight-razor shave with hot towels, warm lather and a cool balm after." },
+      { "meta": "25 min · $30", "title": "The beard", "body": "Trim, shape and line-up, with oil worked in so it sits right for days." }
+    ],
+    "quote": { "text": "“Best forty-five minutes of my month. I didn't look at my phone once.”", "by": "A regular, Port Credit" },
+    "cta": { "title": "Your chair is waiting.", "body": "Pick a time that suits you. We'll keep the lamp on." }
+  },
+  "footer": {
+    "line": "A made-up barbershop. One chair, by appointment.",
+    "address": ["212 Lakeshore Rd W (sample address)", "Mississauga, ON"],
+    "hours": ["Tue–Fri 10–8", "Sat 9–5", "Sun–Mon closed"]
+  }
+}
