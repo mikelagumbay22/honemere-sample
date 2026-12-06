@@ -1,40 +1,1009 @@
 {
-  "name": "Honemere",
-  "tagline": "Barbershop, Mississauga",
-  "description": "Honemere is a made-up appointment-only barbershop in Mississauga. Sample design by Northpage.",
-  "colors": { "bg": "#0B0B0B", "bg2": "#080808", "text": "#E9DFCB", "cream": "#F3E6C8", "accent": "#E0A04A", "line": "rgba(243,230,200,.14)" },
-  "fonts": { "serif": "'Cormorant Garamond', Georgia, serif", "sans": "'Inter', system-ui, sans-serif", "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" },
-  "cta": { "label": "Book a chair", "slug": "visit" },
-  "pages": [
-    { "slug": "", "label": "Home" },
-    { "slug": "the-chair", "label": "The Chair", "blurb": "Cuts, hot-towel shaves and beard work, with how long each one takes and what it costs." },
-    { "slug": "visit", "label": "Visit", "blurb": "Where we are, when we are open, and how to book your time in the chair." },
-    { "slug": "about", "label": "About", "blurb": "A short note on why the shop has one chair and one lamp." }
-  ],
-  "hero": {
-    "poster": "hero/poster.webp",
-    "desktop": { "dir": "hero/d", "count": 96 },
-    "mobile": { "dir": "hero/m", "count": 96 },
-    "scrollHeight": "420vh",
-    "beats": [
-      { "from": 0.0, "to": 0.2, "pos": "top", "kicker": "Mississauga · By appointment", "text": "One chair. One lamp." },
-      { "from": 0.34, "to": 0.58, "pos": "left", "text": "No rush. Just a good cut." },
-      { "from": 0.74, "to": 1.0, "pos": "bottom", "text": "Honemere", "sub": "Cuts, hot-towel shaves and beard work, one guest at a time." }
-    ]
+ "name": "Honemere",
+ "tagline": "Barbershop, Mississauga",
+ "description": "Honemere is a made-up appointment-only barbershop in Mississauga. Sample design by Northpage.",
+ "colors": {
+  "bg": "#0B0B0B",
+  "bg2": "#080808",
+  "text": "#E9DFCB",
+  "cream": "#F3E6C8",
+  "accent": "#E0A04A",
+  "line": "rgba(243,230,200,.14)"
+ },
+ "fonts": {
+  "serif": "'Cormorant Garamond', Georgia, serif",
+  "sans": "'Inter', system-ui, sans-serif",
+  "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap"
+ },
+ "cta": {
+  "label": "Book a chair",
+  "slug": "book"
+ },
+ "pages": [
+  {
+   "slug": "",
+   "label": "Home"
   },
-  "home": {
-    "intro": { "kicker": "The shop", "title": "A quiet room, a classic chair, and as long as your cut needs.", "body": "We book one guest at a time, so nobody is waiting behind you and nothing is rushed. Come in, sit down, and tell us how you like it." },
-    "cards": [
-      { "meta": "45 min · $55", "title": "The cut", "body": "Scissors and clippers, a wash, and a hot towel to finish. Shaped to how you actually wear your hair." },
-      { "meta": "40 min · $50", "title": "The shave", "body": "A traditional straight-razor shave with hot towels, warm lather and a cool balm after." },
-      { "meta": "25 min · $30", "title": "The beard", "body": "Trim, shape and line-up, with oil worked in so it sits right for days." }
-    ],
-    "quote": { "text": "“Best forty-five minutes of my month. I didn't look at my phone once.”", "by": "A regular, Port Credit" },
-    "cta": { "title": "Your chair is waiting.", "body": "Pick a time that suits you. We'll keep the lamp on." }
+  {
+   "slug": "services",
+   "label": "Services",
+   "blurb": "Haircuts, fades, hot towel shaves, beard work and kids cuts, with prices and times.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "tools-gold",
+     "kicker": "Services & prices",
+     "title": "The menu",
+     "body": "Every service includes a consultation, a hot towel and a style finish."
+    },
+    {
+     "type": "menu",
+     "groups": [
+      {
+       "name": "Haircuts",
+       "items": [
+        {
+         "name": "The Honemere Cut",
+         "price": "$55",
+         "time": "45 min",
+         "desc": "Scissor and clipper cut, wash, hot towel and style."
+        },
+        {
+         "name": "Skin Fade",
+         "price": "$50",
+         "time": "45 min",
+         "desc": "Foil-shaver finish, blended by hand, sharp line-up."
+        },
+        {
+         "name": "Taper & Texture",
+         "price": "$50",
+         "time": "40 min",
+         "desc": "A soft taper with scissor work through the top."
+        },
+        {
+         "name": "Long Hair Cut",
+         "price": "$65",
+         "time": "60 min",
+         "desc": "Shoulder-length and longer. Shape, layers and a blow-dry."
+        },
+        {
+         "name": "Buzz & Line-up",
+         "price": "$32",
+         "time": "25 min",
+         "desc": "One length all over, clean edges, done fast."
+        }
+       ]
+      },
+      {
+       "name": "Shaves & Beards",
+       "items": [
+        {
+         "name": "Hot Towel Shave",
+         "price": "$50",
+         "time": "40 min",
+         "desc": "Three hot towels, warm lather, straight razor, cool balm."
+        },
+        {
+         "name": "Head Shave",
+         "price": "$45",
+         "time": "35 min",
+         "desc": "Straight-razor smooth, with a scalp massage to finish."
+        },
+        {
+         "name": "Beard Sculpt",
+         "price": "$32",
+         "time": "25 min",
+         "desc": "Trim, shape and razor line, with oil worked in."
+        },
+        {
+         "name": "Beard Tidy",
+         "price": "$20",
+         "time": "15 min",
+         "desc": "A quick clean-up between full sculpts."
+        }
+       ]
+      },
+      {
+       "name": "Together",
+       "items": [
+        {
+         "name": "Cut + Beard Sculpt",
+         "price": "$78",
+         "time": "70 min",
+         "desc": "Our most-booked pairing. One seat, one hour and ten."
+        },
+        {
+         "name": "Cut + Hot Towel Shave",
+         "price": "$95",
+         "time": "85 min",
+         "desc": "The full ritual. Book a Friday evening and thank us later."
+        },
+        {
+         "name": "The Groom",
+         "price": "$140",
+         "time": "2 hrs",
+         "desc": "Cut, shave, facial mask and a quiet drink, the week of the wedding."
+        }
+       ]
+      },
+      {
+       "name": "Young Guests",
+       "note": "Ages 12 and under. Parents welcome to sit in.",
+       "items": [
+        {
+         "name": "Kids Cut",
+         "price": "$32",
+         "time": "30 min",
+         "desc": "Patient, unhurried, with a booster seat and a lollipop."
+        },
+        {
+         "name": "First Haircut",
+         "price": "$35",
+         "time": "30 min",
+         "desc": "A keepsake lock of hair and a photo, if you would like one."
+        },
+        {
+         "name": "Teen Cut",
+         "price": "$42",
+         "time": "40 min",
+         "desc": "Ages 13–17. Whatever they saw online, we can talk it through."
+        }
+       ]
+      }
+     ],
+     "note": "Sample prices for a design sample. Running late? Text us and we will do what we can."
+    },
+    {
+     "type": "split",
+     "image": "hot-towel",
+     "reverse": true,
+     "kicker": "Signature",
+     "title": "The hot towel shave",
+     "body": [
+      "Three hot towels to soften the beard, warm lather worked in by brush, then a single-blade straight razor with the grain and once more across. A cold towel and balm to finish.",
+      "It takes forty minutes, and most guests nod off at least once."
+     ],
+     "bullets": [
+      "Fresh blade for every guest",
+      "Fragrance-free option for sensitive skin",
+      "Add a head shave for $25"
+     ],
+     "cta": {
+      "label": "Book a shave",
+      "slug": "book"
+     }
+    },
+    {
+     "type": "faq",
+     "kicker": "Good to know",
+     "title": "Questions we hear a lot",
+     "items": [
+      {
+       "q": "Do you take walk-ins?",
+       "a": "We are appointment-only so nobody waits. If there is a gap in the day we post it on the booking page, so check there first."
+      },
+      {
+       "q": "What if I am running late?",
+       "a": "Text us at (905) 555-0142. Up to ten minutes we can usually keep your full service. After that we may need to shorten it or move you."
+      },
+      {
+       "q": "What is your cancellation policy?",
+       "a": "Free changes up to 12 hours before. Inside 12 hours we ask for a $20 fee, which goes toward your next visit."
+      }
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "title": "Know what you want?",
+     "body": "Booking takes about a minute."
+    }
+   ]
   },
-  "footer": {
-    "line": "A made-up barbershop. One chair, by appointment.",
-    "address": ["212 Lakeshore Rd W (sample address)", "Mississauga, ON"],
-    "hours": ["Tue–Fri 10–8", "Sat 9–5", "Sun–Mon closed"]
+  {
+   "slug": "barbers",
+   "label": "Barbers",
+   "blurb": "Meet the four barbers at Honemere and what each one does best.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "interior-2",
+     "kicker": "The team",
+     "title": "Meet the barbers",
+     "body": "Pick a favourite, or tell us what you are after and we will match you."
+    },
+    {
+     "type": "team",
+     "people": [
+      {
+       "name": "Theo Marchetti",
+       "role": "Owner · Master barber",
+       "image": "team-1",
+       "bio": "Opened Honemere after twelve years in shops downtown. Theo loves classic scissor cuts and a long, slow shave.",
+       "tags": [
+        "Scissor cuts",
+        "Hot towel shaves",
+        "Long hair"
+       ]
+      },
+      {
+       "name": "Dev Okafor",
+       "role": "Senior barber",
+       "image": "team-2",
+       "bio": "Precise and calm. Dev is the one to see for a skin fade that still looks clean three weeks later.",
+       "tags": [
+        "Skin fades",
+        "Line-ups",
+        "Beard sculpt"
+       ]
+      },
+      {
+       "name": "Rafa Quintero",
+       "role": "Barber",
+       "image": "team-3",
+       "bio": "Trained in Montréal and loves texture. Rafa will talk you into a cut you did not know you wanted.",
+       "tags": [
+        "Textured crops",
+        "Tapers",
+        "Curly hair"
+       ]
+      },
+      {
+       "name": "Sami Haddad",
+       "role": "Barber · Kids specialist",
+       "image": "team-4",
+       "bio": "Patient with nervous first-timers and teenagers alike. Sami also does our wedding-party bookings.",
+       "tags": [
+        "Kids cuts",
+        "Groom packages",
+        "Head shaves"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "split",
+     "image": "cut-color",
+     "kicker": "How we work",
+     "title": "Same barber, every visit, if you like",
+     "body": [
+      "Most regulars stick with one barber, and we keep notes on every cut: clipper guards, how you part it, what you did not love last time. Switch whenever you want; the notes come with you."
+     ],
+     "bullets": [
+      "Ongoing training every month",
+      "Every barber cuts every hair type",
+      "Kids welcome with any barber"
+     ]
+    },
+    {
+     "type": "reviews",
+     "kicker": "Kind words",
+     "title": "What regulars tell us",
+     "summary": {
+      "score": "4.9",
+      "text": "from 312 guest reviews (sample figures)"
+     },
+     "items": [
+      {
+       "text": "Best forty-five minutes of my month. I didn't look at my phone once.",
+       "name": "Marcus L.",
+       "meta": "Regular since 2023"
+      },
+      {
+       "text": "Dev fixed a fade another shop wrecked. He explained exactly what he was doing and it grew out perfectly.",
+       "name": "Jordan P.",
+       "meta": "Skin fade"
+      },
+      {
+       "text": "The hot towel shave is the real thing. Three towels, warm lather, no rushing. I booked my dad for his birthday.",
+       "name": "Andre K.",
+       "meta": "Hot towel shave"
+      },
+      {
+       "text": "My son was terrified of haircuts. Sami made it a game and now he asks when he can go back.",
+       "name": "Priya S.",
+       "meta": "Kids cut"
+      },
+      {
+       "text": "Quiet room, good music, an actual conversation. It feels like a members' club without the membership.",
+       "name": "Liam O.",
+       "meta": "Cut + beard"
+      },
+      {
+       "text": "Booked the whole wedding party for The Groom. Seven guys, zero stress, everyone looked sharp in the photos.",
+       "name": "Nate D.",
+       "meta": "Groom package"
+      }
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "title": "Found your barber?",
+     "body": "Choose them when you book, or leave it to us."
+    }
+   ]
+  },
+  {
+   "slug": "gallery",
+   "label": "Gallery",
+   "blurb": "Photos of cuts, shaves and the shop.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "kicker": "Gallery",
+     "title": "From the chair",
+     "body": "A few recent cuts, shaves and corners of the shop. Tap any photo to see it bigger."
+    },
+    {
+     "type": "gallery",
+     "images": [
+      {
+       "src": "fade",
+       "caption": "Skin fade, Dev",
+       "tall": true
+      },
+      {
+       "src": "interior",
+       "caption": "The shop floor",
+       "wide": true
+      },
+      {
+       "src": "shave",
+       "caption": "Hot towel shave"
+      },
+      {
+       "src": "cut-bw",
+       "caption": "Scissor work"
+      },
+      {
+       "src": "beard",
+       "caption": "Beard sculpt",
+       "tall": true
+      },
+      {
+       "src": "tools-gold",
+       "caption": "Tools of the trade"
+      },
+      {
+       "src": "cut-color",
+       "caption": "Textured crop",
+       "wide": true
+      },
+      {
+       "src": "kids",
+       "caption": "Kids cut"
+      },
+      {
+       "src": "interior-2",
+       "caption": "Chairs, waiting"
+      },
+      {
+       "src": "shave-close",
+       "caption": "Straight razor"
+      },
+      {
+       "src": "trimmer",
+       "caption": "Clean line-up"
+      },
+      {
+       "src": "hot-towel",
+       "caption": "Three towels, always",
+       "wide": true
+      },
+      {
+       "src": "scissors",
+       "caption": "Shears"
+      },
+      {
+       "src": "kids-2",
+       "caption": "First haircut"
+      },
+      {
+       "src": "tools-dark",
+       "caption": "Station ready"
+      }
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "title": "See something you like?",
+     "body": "Save the photo and show your barber. We are happy to work from a picture."
+    }
+   ]
+  },
+  {
+   "slug": "gift-cards",
+   "label": "Gift Cards",
+   "blurb": "Honemere gift cards for a cut, a shave or the full ritual.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "shave-close",
+     "kicker": "Gift cards",
+     "title": "An hour well spent",
+     "body": "For birthdays, Father's Day, groomsmen, or anyone who deserves a proper shave."
+    },
+    {
+     "type": "giftcards",
+     "brand": "Honemere",
+     "body": "Digital cards arrive by email in minutes. Printed cards come in a small linen envelope from the shop.",
+     "items": [
+      {
+       "amount": "$55",
+       "title": "The Cut",
+       "body": "Covers our signature cut, with a hot towel finish."
+      },
+      {
+       "amount": "$95",
+       "title": "The Full Ritual",
+       "body": "Cut and hot towel shave. Our favourite thing to give."
+      },
+      {
+       "amount": "$150",
+       "title": "The Regular",
+       "body": "Any mix of services, or three months of beard tidies."
+      }
+     ],
+     "note": "Cards never expire. Sample gift cards: there is no real checkout on this site."
+    },
+    {
+     "type": "steps",
+     "kicker": "How it works",
+     "title": "Easy to give, easy to use",
+     "items": [
+      {
+       "title": "Choose a card",
+       "body": "Pick an amount or a service. Add a short note if you like."
+      },
+      {
+       "title": "Send or pick up",
+       "body": "Email it instantly, or collect a printed card from the shop."
+      },
+      {
+       "title": "They book",
+       "body": "They enter the card code when booking. Any balance stays on the card."
+      },
+      {
+       "title": "Never expires",
+       "body": "Use it next week or next year. It will still be there."
+      }
+     ]
+    },
+    {
+     "type": "faq",
+     "title": "Gift card questions",
+     "items": [
+      {
+       "q": "Can I buy a card in the shop?",
+       "a": "Yes. Pop in during opening hours and we will wrap one up for you."
+      },
+      {
+       "q": "Can the card cover a tip?",
+       "a": "It can. Any leftover balance can go to the barber as a tip if your guest prefers."
+      },
+      {
+       "q": "Do you do corporate or wedding orders?",
+       "a": "We do. Email hello@honemere.example.com with how many and we will put a package together."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "about",
+   "label": "About",
+   "blurb": "Why Honemere books one guest at a time.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "image": "interior",
+     "kicker": "Our story",
+     "title": "One chair. One lamp. That is how it started.",
+     "body": "Honemere began as a single chair in a back room in 2019. Now there are four, and the idea has not changed."
+    },
+    {
+     "type": "split",
+     "image": "scissors",
+     "title": "Why one guest at a time?",
+     "body": [
+      "Theo spent years in busy downtown shops where the next guest was always watching. Cuts were fine, but nobody relaxed.",
+      "At Honemere, each barber books one guest at a time with a short gap in between. It means a proper consultation, no corners cut, and a room that stays calm all day."
+     ],
+     "bullets": [
+      "Locally owned and run",
+      "Fragrance-free products on request",
+      "Neighbourhood partner of a youth hockey team (fictional)"
+     ]
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "value": "2019",
+       "label": "Opened"
+      },
+      {
+       "value": "4",
+       "label": "Barbers"
+      },
+      {
+       "value": "11k+",
+       "label": "Cuts given"
+      },
+      {
+       "value": "4.9",
+       "label": "Average rating"
+      }
+     ],
+     "disclaimer": "Sample figures for a fictional business."
+    },
+    {
+     "type": "split",
+     "image": "tools-dark",
+     "reverse": true,
+     "title": "What we use",
+     "body": [
+      "A short shelf of pomades, clays and oils that we use every day and are happy to recommend. Ask your barber what suits your hair, and we will show you how much to use."
+     ],
+     "bullets": [
+      "Water-based pomade and matte clay",
+      "Unscented beard oil",
+      "Pre-shave oil and alum block"
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "title": "Come and see for yourself.",
+     "body": "First visit? Mention it when you book and we will give you a little extra time."
+    }
+   ]
+  },
+  {
+   "slug": "book",
+   "label": "Book & Visit",
+   "blurb": "Book an appointment, opening hours, location and FAQ.",
+   "sections": [
+    {
+     "type": "pageHero",
+     "kicker": "Book & visit",
+     "title": "Book a chair",
+     "body": "Choose a service, a barber and a time. We confirm every booking by text."
+    },
+    {
+     "type": "form",
+     "id": "book",
+     "kicker": "Book a chair",
+     "title": "Pick a time that suits you",
+     "body": "Tell us what you are after and when you are free. We will confirm by text within the hour during opening times.",
+     "side": [
+      "One guest at a time, no waiting room crowd",
+      "Free changes up to 12 hours before",
+      "Running late? Just text us"
+     ],
+     "image": "scissors",
+     "submit": "Request my appointment",
+     "toast": "Thanks! This is a sample site, so nothing was booked. On a real site, Honemere would text you to confirm.",
+     "fields": [
+      {
+       "name": "service",
+       "label": "Service",
+       "type": "select",
+       "required": true,
+       "full": true,
+       "options": [
+        "The Honemere Cut · $55",
+        "Skin Fade · $50",
+        "Taper & Texture · $50",
+        "Long Hair Cut · $65",
+        "Hot Towel Shave · $50",
+        "Beard Sculpt · $32",
+        "Cut + Beard Sculpt · $78",
+        "Cut + Hot Towel Shave · $95",
+        "Kids Cut · $32",
+        "The Groom · $140"
+       ]
+      },
+      {
+       "name": "barber",
+       "label": "Barber",
+       "type": "select",
+       "options": [
+        "No preference",
+        "Theo",
+        "Dev",
+        "Rafa",
+        "Sami"
+       ]
+      },
+      {
+       "name": "date",
+       "label": "Date",
+       "type": "date",
+       "required": true
+      },
+      {
+       "name": "time",
+       "label": "Time",
+       "type": "chips",
+       "full": true,
+       "options": [
+        "10:00",
+        "11:15",
+        "12:30",
+        "2:00",
+        "3:15",
+        "4:30",
+        "6:00",
+        "7:15"
+       ]
+      },
+      {
+       "name": "name",
+       "label": "Your name",
+       "required": true
+      },
+      {
+       "name": "phone",
+       "label": "Mobile",
+       "type": "tel",
+       "required": true,
+       "placeholder": "(905) 555-0100"
+      },
+      {
+       "name": "notes",
+       "label": "Anything we should know?",
+       "type": "textarea",
+       "rows": 3,
+       "full": true,
+       "placeholder": "First visit, a photo you like, sensitive skin…"
+      }
+     ]
+    },
+    {
+     "type": "visit",
+     "kicker": "Find us",
+     "title": "Two minutes from the lake",
+     "mapLabel": "Honemere · 18 Coldwater Lane",
+     "mapSub": "Map preview · sample location",
+     "address": [
+      "18 Coldwater Lane, Unit 2",
+      "Port Credit, Mississauga, ON"
+     ],
+     "hours": [
+      [
+       "Monday",
+       "Closed"
+      ],
+      [
+       "Tuesday",
+       "10:00 am – 8:00 pm"
+      ],
+      [
+       "Wednesday",
+       "10:00 am – 8:00 pm"
+      ],
+      [
+       "Thursday",
+       "10:00 am – 8:00 pm"
+      ],
+      [
+       "Friday",
+       "10:00 am – 8:00 pm"
+      ],
+      [
+       "Saturday",
+       "9:00 am – 5:00 pm"
+      ],
+      [
+       "Sunday",
+       "Closed"
+      ]
+     ],
+     "contact": [
+      "(905) 555-0142",
+      "hello@honemere.example.com"
+     ],
+     "notes": [
+      "Free two-hour street parking on Coldwater Lane.",
+      "Ten-minute walk from Port Credit GO.",
+      "Step-free entrance, with an accessible washroom."
+     ]
+    },
+    {
+     "type": "faq",
+     "kicker": "Good to know",
+     "title": "Questions we hear a lot",
+     "items": [
+      {
+       "q": "Do you take walk-ins?",
+       "a": "We are appointment-only so nobody waits. If there is a gap in the day we post it on the booking page, so check there first."
+      },
+      {
+       "q": "What if I am running late?",
+       "a": "Text us at (905) 555-0142. Up to ten minutes we can usually keep your full service. After that we may need to shorten it or move you."
+      },
+      {
+       "q": "What is your cancellation policy?",
+       "a": "Free changes up to 12 hours before. Inside 12 hours we ask for a $20 fee, which goes toward your next visit."
+      },
+      {
+       "q": "Do you cut curly and textured hair?",
+       "a": "Yes, every barber here does. Rafa especially loves curls and coils, so mention it when you book."
+      },
+      {
+       "q": "Can I bring my kids?",
+       "a": "Of course. Kids cuts are Tuesday to Saturday, and we have a booster seat and a bowl of lollipops ready."
+      },
+      {
+       "q": "How do I pay?",
+       "a": "Tap, card or cash. Tips are optional and go straight to your barber."
+      }
+     ]
+    },
+    {
+     "type": "ctaBand",
+     "image": "interior-2",
+     "title": "Buying for someone else?",
+     "body": "Honemere gift cards never expire.",
+     "cta": {
+      "label": "Gift cards",
+      "slug": "gift-cards"
+     }
+    }
+   ]
   }
+ ],
+ "hero": {
+  "poster": "hero/poster.webp",
+  "desktop": {
+   "dir": "hero/d",
+   "count": 96
+  },
+  "mobile": {
+   "dir": "hero/m",
+   "count": 96
+  },
+  "scrollHeight": "420vh",
+  "beats": [
+   {
+    "from": 0.0,
+    "to": 0.2,
+    "pos": "top",
+    "kicker": "Mississauga · By appointment",
+    "text": "One chair. One lamp."
+   },
+   {
+    "from": 0.34,
+    "to": 0.58,
+    "pos": "left",
+    "text": "No rush. Just a good cut."
+   },
+   {
+    "from": 0.74,
+    "to": 1.0,
+    "pos": "bottom",
+    "text": "Honemere",
+    "sub": "Cuts, hot-towel shaves and beard work, one guest at a time."
+   }
+  ]
+ },
+ "home": {
+  "sections": [
+   {
+    "type": "strip",
+    "items": [
+     "Appointment only",
+     "One guest at a time",
+     "Hot towel on every service",
+     "Port Credit, Mississauga"
+    ]
+   },
+   {
+    "type": "intro",
+    "kicker": "The shop",
+    "title": "A quiet room, a classic chair, and as long as your cut needs.",
+    "body": "We book one guest per barber at a time, so nobody is waiting behind you and nothing is rushed. Come in, sit down, and tell us how you like it."
+   },
+   {
+    "type": "cards",
+    "cols": 3,
+    "items": [
+     {
+      "image": "cut-bw",
+      "meta": "45 min · $55",
+      "title": "The cut",
+      "body": "Scissors and clippers, a wash, and a hot towel to finish. Shaped to how you actually wear your hair.",
+      "link": {
+       "label": "See the menu",
+       "slug": "services"
+      }
+     },
+     {
+      "image": "shave",
+      "meta": "40 min · $50",
+      "title": "The shave",
+      "body": "A traditional straight-razor shave with hot towels, warm lather and a cool balm after.",
+      "link": {
+       "label": "See the menu",
+       "slug": "services"
+      }
+     },
+     {
+      "image": "beard",
+      "meta": "25 min · $32",
+      "title": "The beard",
+      "body": "Trim, shape and razor line, with oil worked in so it sits right for days.",
+      "link": {
+       "label": "See the menu",
+       "slug": "services"
+      }
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "image": "interior",
+    "kicker": "Since 2019",
+    "title": "Built like the old shops, run like a good restaurant",
+    "body": [
+     "Leather chairs, checkered floor, a record on in the corner. You get a coffee or a cold drink when you sit down, and your barber already knows your name from the booking.",
+     "We keep a short list of products we actually use, and we will never push you into buying anything."
+    ],
+    "cta": {
+     "label": "Our story",
+     "slug": "about"
+    }
+   },
+   {
+    "type": "team",
+    "kicker": "The barbers",
+    "title": "Four chairs, four steady hands",
+    "body": "Every barber here has at least eight years behind the chair. Pick who you like, or let us match you.",
+    "people": [
+     {
+      "name": "Theo Marchetti",
+      "role": "Owner · Master barber",
+      "image": "team-1",
+      "bio": "Opened Honemere after twelve years in shops downtown. Theo loves classic scissor cuts and a long, slow shave.",
+      "tags": [
+       "Scissor cuts",
+       "Hot towel shaves",
+       "Long hair"
+      ]
+     },
+     {
+      "name": "Dev Okafor",
+      "role": "Senior barber",
+      "image": "team-2",
+      "bio": "Precise and calm. Dev is the one to see for a skin fade that still looks clean three weeks later.",
+      "tags": [
+       "Skin fades",
+       "Line-ups",
+       "Beard sculpt"
+      ]
+     },
+     {
+      "name": "Rafa Quintero",
+      "role": "Barber",
+      "image": "team-3",
+      "bio": "Trained in Montréal and loves texture. Rafa will talk you into a cut you did not know you wanted.",
+      "tags": [
+       "Textured crops",
+       "Tapers",
+       "Curly hair"
+      ]
+     },
+     {
+      "name": "Sami Haddad",
+      "role": "Barber · Kids specialist",
+      "image": "team-4",
+      "bio": "Patient with nervous first-timers and teenagers alike. Sami also does our wedding-party bookings.",
+      "tags": [
+       "Kids cuts",
+       "Groom packages",
+       "Head shaves"
+      ]
+     }
+    ],
+    "cols": 4
+   },
+   {
+    "type": "quote",
+    "text": "“Dev fixed a fade another shop wrecked. It grew out perfectly.”",
+    "by": "Jordan P. · Skin fade (sample review)"
+   },
+   {
+    "type": "gallery",
+    "kicker": "From the chair",
+    "title": "Recent work",
+    "images": [
+     {
+      "src": "fade",
+      "caption": "Skin fade, Dev",
+      "tall": true
+     },
+     {
+      "src": "interior",
+      "caption": "The shop floor",
+      "wide": true
+     },
+     {
+      "src": "shave",
+      "caption": "Hot towel shave"
+     },
+     {
+      "src": "cut-bw",
+      "caption": "Scissor work"
+     },
+     {
+      "src": "beard",
+      "caption": "Beard sculpt",
+      "tall": true
+     },
+     {
+      "src": "tools-gold",
+      "caption": "Tools of the trade"
+     },
+     {
+      "src": "cut-color",
+      "caption": "Textured crop",
+      "wide": true
+     },
+     {
+      "src": "trimmer",
+      "caption": "Clean line-up"
+     }
+    ]
+   },
+   {
+    "type": "reviews",
+    "kicker": "Kind words",
+    "title": "What regulars tell us",
+    "summary": {
+     "score": "4.9",
+     "text": "from 312 guest reviews (sample figures)"
+    },
+    "items": [
+     {
+      "text": "Best forty-five minutes of my month. I didn't look at my phone once.",
+      "name": "Marcus L.",
+      "meta": "Regular since 2023"
+     },
+     {
+      "text": "Dev fixed a fade another shop wrecked. He explained exactly what he was doing and it grew out perfectly.",
+      "name": "Jordan P.",
+      "meta": "Skin fade"
+     },
+     {
+      "text": "The hot towel shave is the real thing. Three towels, warm lather, no rushing. I booked my dad for his birthday.",
+      "name": "Andre K.",
+      "meta": "Hot towel shave"
+     }
+    ]
+   },
+   {
+    "type": "ctaBand",
+    "image": "hot-towel",
+    "title": "Your chair is waiting.",
+    "body": "Pick a time that suits you. We will keep the lamp on.",
+    "cta2": {
+     "label": "Gift cards",
+     "slug": "gift-cards"
+    }
+   }
+  ]
+ },
+ "footer": {
+  "line": "Appointment-only barbershop in Port Credit. One guest at a time.",
+  "phone": "(905) 555-0142",
+  "email": "hello@honemere.example.com",
+  "address": [
+   "18 Coldwater Lane, Unit 2",
+   "Port Credit, Mississauga, ON"
+  ],
+  "hours": [
+   "Tue–Fri 10–8",
+   "Sat 9–5",
+   "Sun–Mon closed"
+  ]
+ }
 }
